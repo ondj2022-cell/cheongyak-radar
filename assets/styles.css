@@ -4,3 +4,9 @@
 .badge.disc{background:#ffe1e1;color:#9b1c1c}.case{font-weight:700;color:#475569}
 body.dark .modetab{background:#1e293b}body.dark .modetab.active{background:#e2e8f0;color:#0f172a;border-color:#e2e8f0}
 body.dark .warn{background:#3a2f14;border-color:#8a6d1f;color:#f5d98b}body.dark .case{color:#94a3b8}
+
+[hidden]{display:none!important}
+.partners-notice{font-size:16px;font-weight:700;line-height:1.6;color:#7a2e0e;background:#fff3d6;border:2px solid #f0b429;border-radius:12px;padding:12px 14px;margin:14px 0}
+body.dark .partners-notice{color:#ffe1a8;background:#3a2f14;border-color:#c99700}
+.link-note{font-size:13px;color:#475569;margin:6px 0 0}
+body.dark .link-note{color:#cbd5e1}
