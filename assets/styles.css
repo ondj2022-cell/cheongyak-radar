@@ -10,3 +10,14 @@ body.dark .warn{background:#3a2f14;border-color:#8a6d1f;color:#f5d98b}body.dark 
 body.dark .partners-notice{color:#ffe1a8;background:#3a2f14;border-color:#c99700}
 .link-note{font-size:13px;color:#475569;margin:6px 0 0}
 body.dark .link-note{color:#cbd5e1}
+
+/* 오늘 기준 요약·공유·모바일 터치 보강 */
+.today-strip{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.today-chip{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:8px 12px;border:1px solid #e2e8f0;border-radius:999px;background:#fff;font-size:14px;font-weight:700}
+body.dark .today-chip{background:#1e293b;border-color:#334155}
+.hero-btns{display:flex;gap:8px;flex-wrap:wrap}
+.share-card{min-height:44px;font-weight:700}
+.btn{min-height:44px;display:inline-flex;align-items:center}
+.fav{min-width:44px;min-height:44px}
+.card h3{word-break:keep-all;overflow-wrap:anywhere}
+@media(max-width:560px){.today-chip{flex:1 1 100%;justify-content:center}.stats{grid-template-columns:1fr 1fr}.stat b{font-size:22px}input,select,button{min-height:44px;font-size:16px}.tabbar a{padding:10px 12px;font-size:14px}.hero{padding-top:18px}.card{padding:14px}}
